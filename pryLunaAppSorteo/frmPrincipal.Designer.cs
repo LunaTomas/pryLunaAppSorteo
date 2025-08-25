@@ -34,8 +34,7 @@
             btnRegistrar = new Button();
             txtNombreSorteo = new TextBox();
             dtpFechaSorteo = new DateTimePicker();
-            nudCantidadParticipantes = new NumericUpDown();
-            ((System.ComponentModel.ISupportInitialize)nudCantidadParticipantes).BeginInit();
+            textBox1 = new TextBox();
             SuspendLayout();
             // 
             // lblNombreSorteo
@@ -95,13 +94,13 @@
             dtpFechaSorteo.Size = new Size(200, 25);
             dtpFechaSorteo.TabIndex = 7;
             // 
-            // nudCantidadParticipantes
+            // textBox1
             // 
-            nudCantidadParticipantes.Font = new Font("Segoe UI", 10F);
-            nudCantidadParticipantes.Location = new Point(307, 122);
-            nudCantidadParticipantes.Name = "nudCantidadParticipantes";
-            nudCantidadParticipantes.Size = new Size(77, 25);
-            nudCantidadParticipantes.TabIndex = 8;
+            textBox1.Font = new Font("Segoe UI", 10F);
+            textBox1.Location = new Point(307, 122);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(100, 25);
+            textBox1.TabIndex = 8;
             // 
             // frmPrincipal
             // 
@@ -109,7 +108,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(255, 224, 192);
             ClientSize = new Size(546, 232);
-            Controls.Add(nudCantidadParticipantes);
+            Controls.Add(textBox1);
             Controls.Add(dtpFechaSorteo);
             Controls.Add(txtNombreSorteo);
             Controls.Add(btnRegistrar);
@@ -118,7 +117,6 @@
             Controls.Add(lblNombreSorteo);
             Name = "frmPrincipal";
             Text = "Principal";
-            ((System.ComponentModel.ISupportInitialize)nudCantidadParticipantes).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -131,6 +129,6 @@
         private Button btnRegistrar;
         private TextBox txtNombreSorteo;
         private DateTimePicker dtpFechaSorteo;
-        private NumericUpDown nudCantidadParticipantes;
+        private TextBox textBox1;
     }
 }
