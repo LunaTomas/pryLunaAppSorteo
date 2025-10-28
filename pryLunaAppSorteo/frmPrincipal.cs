@@ -21,5 +21,25 @@ namespace pryLunaAppSorteo
         {
 
         }
+
+        private void btnRegistrar_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Sorteo registrado con exito", "Informacion", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void txtNombreSorteo_TextChanged(object sender, EventArgs e)
+        {
+            dtpFechaSorteo.Enabled = true;
+        }
+
+        private void nudCantidadParticipantes_ValueChanged(object sender, EventArgs e)
+        {
+            btnRegistrar.Enabled = true;
+        }
+
+        private void dtpFechaSorteo_ValueChanged(object sender, EventArgs e)
+        {
+            nudCantidadParticipantes.Enabled = true;
+        }
     }
 }

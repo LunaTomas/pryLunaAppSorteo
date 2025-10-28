@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmPrincipal));
             lblNombreSorteo = new Label();
             lblFechaSorteo = new Label();
             lblCantidadParticipantes = new Label();
@@ -71,6 +72,7 @@
             // btnRegistrar
             // 
             btnRegistrar.BackColor = Color.FromArgb(255, 192, 128);
+            btnRegistrar.Enabled = false;
             btnRegistrar.Font = new Font("Segoe UI", 14F);
             btnRegistrar.Location = new Point(358, 176);
             btnRegistrar.Name = "btnRegistrar";
@@ -78,6 +80,7 @@
             btnRegistrar.TabIndex = 3;
             btnRegistrar.Text = "Registrar";
             btnRegistrar.UseVisualStyleBackColor = false;
+            btnRegistrar.Click += btnRegistrar_Click;
             // 
             // txtNombreSorteo
             // 
@@ -86,22 +89,27 @@
             txtNombreSorteo.Name = "txtNombreSorteo";
             txtNombreSorteo.Size = new Size(200, 25);
             txtNombreSorteo.TabIndex = 4;
+            txtNombreSorteo.TextChanged += txtNombreSorteo_TextChanged;
             // 
             // dtpFechaSorteo
             // 
+            dtpFechaSorteo.Enabled = false;
             dtpFechaSorteo.Font = new Font("Segoe UI", 10F);
             dtpFechaSorteo.Location = new Point(307, 75);
             dtpFechaSorteo.Name = "dtpFechaSorteo";
             dtpFechaSorteo.Size = new Size(200, 25);
             dtpFechaSorteo.TabIndex = 7;
+            dtpFechaSorteo.ValueChanged += dtpFechaSorteo_ValueChanged;
             // 
             // nudCantidadParticipantes
             // 
+            nudCantidadParticipantes.Enabled = false;
             nudCantidadParticipantes.Font = new Font("Segoe UI", 10F);
             nudCantidadParticipantes.Location = new Point(307, 122);
             nudCantidadParticipantes.Name = "nudCantidadParticipantes";
             nudCantidadParticipantes.Size = new Size(77, 25);
             nudCantidadParticipantes.TabIndex = 8;
+            nudCantidadParticipantes.ValueChanged += nudCantidadParticipantes_ValueChanged;
             // 
             // frmPrincipal
             // 
@@ -116,8 +124,11 @@
             Controls.Add(lblCantidadParticipantes);
             Controls.Add(lblFechaSorteo);
             Controls.Add(lblNombreSorteo);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmPrincipal";
-            Text = "Principal";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Registro de sorteos";
             ((System.ComponentModel.ISupportInitialize)nudCantidadParticipantes).EndInit();
             ResumeLayout(false);
             PerformLayout();
